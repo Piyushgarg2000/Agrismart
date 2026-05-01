@@ -1,0 +1,7 @@
+# Python dependencies for soil scanner model
+# Install using: pip install -r requirements.txt
+numpy>=1.24.0
+tensorflow>=2.13.0
+keras>=2.13.0
+pandas>=2.0.0
+Pillow>=10.0.0
